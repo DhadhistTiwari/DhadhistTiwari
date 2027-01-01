@@ -2,9 +2,9 @@
 
 # 👋 Hi, I'm Dhadhist Tiwari
 
-### 🚀 Computer Science Student • Java & DSA Enthusiast • Full Stack Developer • Oracle OCI AI Certified
+### 🚀 3rd Year B.Tech CSE Student • Full Stack Developer • Java & DSA • Cloud & AI Enthusiast
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&pause=1000&color=F7C948&center=true&vCenter=true&width=900&lines=Welcome+to+my+GitHub!;Java+Developer;Full+Stack+Developer;DSA+Learner;Oracle+OCI+AI+Certified;Always+Learning+New+Technologies" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&pause=1000&color=F7C948&center=true&vCenter=true&width=900&lines=Welcome+to+my+GitHub!;Modern+Full+Stack+Developer;Java+%26+DSA+Problem+Solver;IBM+Cloud+%26+Oracle+OCI+AI+Certified;Always+Building+%26+Learning" alt="Typing SVG" />
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=DhadhistTiwari&label=Profile%20Views&color=f59e0b&style=for-the-badge" alt="Profile Views" />
@@ -13,10 +13,13 @@
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/dhadhisttiwari" target="_blank">
+  <a href="https://dhadhist-tiwari.dt-m.workers.dev/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-161B22?style=for-the-badge&logo=cloudflare&logoColor=F7C948" alt="Portfolio"/>
+  </a>
+  <a href="https://www.linkedin.com/in/dhadhisttiwari" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=F7C948" alt="LinkedIn"/>
   </a>
-  <a href="https://leetcode.com/D_Tiwari_" target="_blank">
+  <a href="https://leetcode.com/u/D_Tiwari_/" target="_blank">
     <img src="https://img.shields.io/badge/LeetCode-161B22?style=for-the-badge&logo=leetcode&logoColor=F59E0B" alt="LeetCode"/>
   </a>
   <a href="mailto:dhadhist.t07@gmail.com">
@@ -30,34 +33,34 @@
 
 ## 🧑‍💻 About Me
 
-- 🎓 **B.Tech Computer Science Engineering Student** passionate about software development.
-- 💡 **Passionate about Software Development**, turning ideas into efficient, real-world applications.
-- 🏅 **Smart India Hackathon (SIH) Participant** experienced in collaborative, fast-paced problem-solving.
-- ⚙️ **Current Focus:** Deepening expertise in Java, Data Structures & Algorithms, Cloud Computing, and AI.
-- ⚡ **Fun Fact:** I enjoy architecting applications from database design up to user interface integration.
+- 🎓 **Third-Year B.Tech CSE Student** at G.H. Raisoni College of Engineering, Nagpur (**CGPA: 8.85/10**).
+- 💡 **Full Stack Builder:** Turning ideas into real-world web and IoT systems—from backend APIs and databases to clean, responsive UIs.
+- 🏅 **Hackathon Team Lead:** Led a 4-member team in the **Bharatiya Antariksh Hackathon (ISRO & Hack2skill)** and built AI solutions for **Google Cloud Agentic AI Day**.
+- ⚙️ **Current Focus:** Mastering Node.js backend architecture, Java DSA (pushing toward 500+ LeetCode problems), Cloud Infrastructure, and applied AI.
+- ⚡ **Portfolio:** Check out my live site at [dhadhist-tiwari.dt-m.workers.dev](https://dhadhist-tiwari.dt-m.workers.dev/).
 
 ---
 
 ## 🛠️ Tech Stack
 
-### 🚀 Programming Languages & Core
+### 🚀 Languages & Core
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=java,c,cpp,js" alt="Languages" />
+    <img src="https://skillicons.dev/icons?i=java,js,py,c,cpp&theme=dark" alt="Languages" />
   </a>
 </p>
 
 ### 🌐 Frontend & Backend Development
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,react,nodejs,express" alt="Web Development" />
+    <img src="https://skillicons.dev/icons?i=html,css,tailwind,react,nextjs,nodejs,express&theme=dark" alt="Web Development" />
   </a>
 </p>
 
-### 💾 Databases, Tools & Ecosystem
+### 💾 Databases, Cloud & Tools
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=mysql,mongodb,git,github,vscode,npm" alt="Tools and Databases" />
+    <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,firebase,cloudflare,git,github,vscode&theme=dark" alt="Tools and Databases" />
   </a>
 </p>
 
@@ -68,26 +71,38 @@
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <h3>🌱 <font color="#F7C948">OxyEra</font></h3>
-      <p>An Environmental Awareness & Sustainability Platform focused on creating awareness about global ecological issues and promoting actionable, sustainable daily practices.</p>
-      <a href="https://github.com/DhadhistTiwari/oxyera-1">📁 View Repository</a>
+      <h3>🎫 <font color="#F7C948">SkipLine</font></h3>
+      <p>Full-stack online queue management & appointment booking platform built with React, Node.js, Express, MongoDB, JWT, and OTP login. Phase 1 live for hospitals; expanding to retail & events.</p>
+      <a href="https://github.com/DhadhistTiwari">📁 Explore on Profile</a>
     </td>
     <td width="50%" valign="top">
-      <h3>⚡ <font color="#F59E0B">KeyBlitz</font></h3>
-      <p>An interactive Typing Speed Test & Practice Application engineered to help users accurately track and significantly improve their net words-per-minute metrics.</p>
+      <h3>🌱 <font color="#F59E0B">OxyEra</font></h3>
+      <p>Hardware + software real-time Air Quality Index (AQI) monitor combining an Arduino-based indoor sensor with a Firebase, Tailwind CSS, and WAQI API web platform for outdoor tracking.</p>
+      <a href="https://github.com/DhadhistTiwari/oxyera-1">📁 View Repository</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>⚡ <font color="#F7C948">KeyBlitz</font></h3>
+      <p>Interactive typing speed & accuracy trainer built with React, Vite, and Tailwind CSS featuring real-time cursor tracking and accurate Net WPM metrics.</p>
       <a href="https://github.com/DhadhistTiwari/keyblitz">📁 View Repository</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧠 <font color="#F59E0B">Sentiment Lab</font></h3>
+      <p>Full-stack sentiment analysis web application combining a Python backend with a React.js frontend for analyzing both text and image inputs.</p>
+      <a href="https://github.com/DhadhistTiwari/Setiment_Lab">📁 View Repository</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>🎮 <font color="#F7C948">Tic Tac Toe</font></h3>
-      <p>A sleek, responsive, and cross-device compatible iteration of the classic Tic Tac Toe game built using clean, vanilla semantic HTML, CSS styling, and dynamic JavaScript logic.</p>
+      <p>Sleek, responsive browser-based classic game built with vanilla HTML, CSS, and JavaScript logic.</p>
       <a href="https://github.com/DhadhistTiwari/tic-tac-toe">📁 View Repository</a>
     </td>
     <td width="50%" valign="top">
-      <h3>📚 Future Projects</h3>
-      <p>Currently planning scalable enterprise Full Stack applications involving complex database schemas and modern cloud deployment strategies.</p>
-      <a href="https://github.com/DhadhistTiwari">📁 Explore Profile</a>
+      <h3>🐍 <font color="#F59E0B">Snake Game</font></h3>
+      <p>Interactive browser-based Snake game featuring progressive speed scaling, pause toggles, timed bonus coins, and audio feedback.</p>
+      <a href="https://github.com/DhadhistTiwari">📁 Explore on Profile</a>
     </td>
   </tr>
 </table>
@@ -96,29 +111,28 @@
 
 ## 🏆 Certifications & Achievements
 
-- 🥇 **Oracle Cloud Infrastructure 2025 AI Foundations Associate** — Validating core knowledge in Artificial Intelligence, Machine Learning workloads, and OCI services.
-- 🚀 **Smart India Hackathon (SIH) Participant** — Built practical technological implementations under rigid timelines.
-- ☕ **Java Developer & Full Stack Developer** — Dedicated to producing maintainable, scalable codebase components.
-- 🧠 **DSA Enthusiast** — Actively refining algorithmic thinking and optimal space-time complexity analysis.
+- ☁️ **IBM Cloud Computing Fundamentals** (2026) — Core cloud architecture, deployment models, and services.
+- 🥇 **Oracle Cloud Infrastructure (OCI) 2025 AI Foundations Associate** — AI/ML workloads and OCI fundamentals.
+- ✨ **Google Gemini Student Certification** — Applied generative AI workflows.
+- 🔷 **Microsoft Azure AI Fundamentals (AI-900)** — Completed training path on Microsoft Learn.
+- 🚀 **Bharatiya Antariksh Hackathon (ISRO & Hack2skill)** — Team Lead for a 4-member team building an AI Crowd Management System concept & AQI visualizer proposal.
 
 ---
 
 ## 📊 GitHub Analytics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=DhadhistTiwari&show_icons=true&theme=dark&bg_color=0D1117&title_color=F7C948&text_color=8B949E&icon_color=F59E0B&border_color=30363D&hide_border=false" alt="GitHub Stats" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=DhadhistTiwari&theme=dark&background=0D1117&title=F59E0B&text=8B949E&fire=F7C948&ring=F59E0B&border=30363D&hide_border=false" alt="GitHub Streak" width="48%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=DhadhistTiwari&theme=github_dark" alt="GitHub Stats" width="49%" />
+  <img src="https://leetcard.jacoblin.cool/D_Tiwari_?theme=dark&font=Poppins&ext=heatmap" alt="LeetCode Stats" width="49%" />
 </div>
 
 <br />
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DhadhistTiwari&layout=compact&theme=dark&bg_color=0D1117&title_color=F7C948&text_color=8B949E&border_color=30363D&hide_border=false" alt="Top Languages" width="48%" />
-  <img src="https://github-profile-trophy.vercel.app/?username=DhadhistTiwari&theme=darkhub&no-bg=false&no-frame=false&margin-w=4&margin-h=4&column=3" alt="GitHub Trophies" width="48%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=DhadhistTiwari&theme=dark&background=0D1117&border=30363D&stroke=30363D&ring=F59E0B&fire=F7C948&currStreakLabel=F59E0B&sideLabels=8B949E&currStreakNum=F0F6FC&sideNums=F0F6FC&dates=8B949E" alt="GitHub Streak" width="60%" />
 </div>
 
 ### 📈 Contribution Graph
-<br />
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=DhadhistTiwari&bg_color=0D1117&color=F59E0B&line=F7C948&point=F0F6FC&area=true&hide_border=false&border_color=30363D" alt="Contribution Graph" width="100%" />
 </p>
@@ -127,26 +141,26 @@
 
 ## 🎯 Current Objectives & Growth
 
-<table>
+<table width="100%">
   <tr>
     <td width="50%" valign="top">
       <h3>📖 <font color="#F7C948">Currently Learning</font></h3>
       <ul>
+        <li>Node.js Backend Architecture & REST APIs</li>
         <li>Advanced Java Data Structures & Algorithms</li>
-        <li>Enterprise-level Full Stack Development</li>
-        <li>Cloud Infrastructure Architecture</li>
-        <li>Applied Artificial Intelligence Integration</li>
-        <li>Essential DevOps Pipeline Basics</li>
+        <li>MongoDB University & Associate Developer Path</li>
+        <li>Cloud Infrastructure & DevOps Basics</li>
+        <li>Applied AI Integration</li>
       </ul>
     </td>
     <td width="50%" valign="top">
-      <h3>🎯 <font color="#F59E0B">2026 Professional Goals</font></h3>
+      <h3>🎯 <font color="#F59E0B">2027 Professional Goals</font></h3>
       <ul>
-        <li>Solve 500+ algorithmic problems on LeetCode</li>
-        <li>Deploy high-impact architectural Full Stack systems</li>
-        <li>Contribute consistently to open-source software ecosystems</li>
-        <li>Incorporate secure cloud methodologies into standard pipelines</li>
-        <li>Secure a dedicated Software Engineering Internship opportunity</li>
+        <li>Reach 500+ algorithmic problems solved on LeetCode</li>
+        <li>Secure a Software Engineering Internship</li>
+        <li>Scale SkipLine to restaurants, retail, and events</li>
+        <li>Contribute consistently to open-source repositories</li>
+        <li>Earn MongoDB Associate Developer certification</li>
       </ul>
     </td>
   </tr>
@@ -183,6 +197,6 @@ Thank you for visiting my GitHub profile! Feel free to explore my repositories o
 <br />
 <br />
 
-<sub>Designed with precision &copy; 2026 | Dhadhist Tiwari</sub>
+<sub>Designed with precision &copy; 2027 | Dhadhist Tiwari</sub>
 
 </div>
